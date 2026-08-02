@@ -30,6 +30,8 @@ jobs:
           - wasm32-unknown-unknown
     steps:
       - uses: actions/checkout@v3
+        with:
+          persist-credentials: false
       - uses: RustCrypto/actions/cargo-cache@master
       - uses: actions-rs/toolchain@v1
         with:
@@ -55,6 +57,8 @@ jobs:
           - stable
     steps:
       - uses: actions/checkout@v3
+        with:
+          persist-credentials: false
       - uses: RustCrypto/actions/cargo-cache@master
       - uses: actions-rs/toolchain@v1
         with:
@@ -75,6 +79,8 @@ jobs:
           - 1.57.0 # MSRV
     steps:
       - uses: actions/checkout@v3
+        with:
+          persist-credentials: false
       - uses: RustCrypto/actions/cargo-cache@master
       - uses: actions-rs/toolchain@v1
         with:
